@@ -164,7 +164,11 @@ main{max-width:560px;margin:0 auto;padding:0 18px 40px}
 .qr:hover{transform:scale(1.03)}
 .qr img{border-radius:4px}
 
+.city{display:inline-flex;align-items:center;gap:6px;margin-top:6px;padding:4px 14px;border-radius:20px;font-family:Mayus,serif;font-size:13px;letter-spacing:.18em;color:var(--oro);box-shadow:inset 0 0 0 1px rgba(185,154,85,.5)}
+.city svg{width:15px;fill:none;stroke:var(--oro);stroke-width:1.8}
+.when{margin-top:10px!important}
 /* ---------- RSVP ---------- */
+.doubt{font-style:italic;margin:26px 0 10px}
 .rsvp{display:grid;gap:8px;text-align:left}
 .rsvp label{font-family:Mayus,serif;font-size:12px;letter-spacing:.16em;color:var(--oro);margin-top:6px}
 .rsvp input,.rsvp select{font:inherit;padding:11px 14px;border-radius:6px;border:1px solid rgba(185,154,85,.6);background:#fff;color:var(--tinta)}

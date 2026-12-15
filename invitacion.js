@@ -1,8 +1,8 @@
 /* ===== DATOS EDITABLES ===== */
 const FECHA = '2027-01-16';          // sábado 16 de enero de 2027
 const HORA = '16:00';                 // hora de la ceremonia (Bolivia, -04:00)
-const WHATSAPP = '';                  // número para confirmar, ej. '59170000000' (vacío = se oculta la sección)
-const LINK_IGLESIA = '';              // link de Google Maps de la Iglesia Bethel Adonai (vacío = se oculta el botón)
+const WHATSAPP = '59172869306';                  // número para confirmar, ej. '59170000000' (vacío = se oculta la sección)
+const LINK_IGLESIA = 'https://maps.app.goo.gl/ZsuXaqEumKeg6rdf8';              // link de Google Maps de la Iglesia Bethel Adonai (vacío = se oculta el botón)
 /* ========================== */
 
 const $ = s => document.querySelector(s);
@@ -139,6 +139,7 @@ lb.onclick=e=>{if(e.target===lb||e.target.closest('.close'))lb.close()};lb.onclo
 /* ===== CONFIRMACIÓN ===== */
 if (WHATSAPP) {
   $('#confirmar').hidden = false;
+  $('#dudas').href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent('¡Hola! Tengo una consulta sobre la boda de Cristian & Angie.')}`;
   $('#rsvp').addEventListener('submit', e => {
     e.preventDefault();
     const name = $('#guest').value.trim(), n = $('#people').value;
