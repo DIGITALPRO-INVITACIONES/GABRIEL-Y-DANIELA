@@ -1,0 +1,24 @@
+INVITACIÓN DIGITAL · BODA DE CRISTIAN & ANGIE
+Sábado 16 de enero de 2027 — Digital Pro
+
+CÓMO PUBLICARLA EN GITHUB PAGES
+1. Crea un repositorio llamado CRISTIAN-Y-ANGIE en la cuenta digitalpro-invitaciones.
+2. Sube TODOS los archivos de esta carpeta a la raíz del repositorio (sin carpetas).
+   Incluye el archivo oculto .nojekyll.
+3. Settings > Pages > Branch: main / (root) > Save.
+4. Link final: https://digitalpro-invitaciones.github.io/CRISTIAN-Y-ANGIE/
+
+DATOS PENDIENTES (abrir invitacion.js, primeras líneas)
+- WHATSAPP = ''      -> poner el número de confirmación, ej. '59170000000'.
+                        Mientras esté vacío, la sección "¿Nos acompañas?" no se muestra.
+- LINK_IGLESIA = ''  -> poner el link de Google Maps de la Iglesia Bethel Adonai.
+                        Mientras esté vacío, el botón "Ver ubicación" de la ceremonia no se muestra.
+
+ARCHIVOS
+index.html, estilo.css, invitacion.js   -> la invitación
+cancion.mp3                             -> "El uno para el otro"
+foto-*.jpg                              -> fotos retocadas
+qr-regalo.jpg                           -> QR de la caja de regalos (se puede ampliar y descargar)
+flores-*.png                            -> arreglos de magnolias
+fuente-*.woff2                          -> tipografías (ver LICENCIA-TIPOGRAFIA.txt)
+portada.jpg                             -> imagen que aparece al compartir el link por WhatsApp
